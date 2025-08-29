@@ -1,0 +1,24 @@
+#Aim
+
+To design and implement a binary counter using  seven-segment LED display, and Arduino Uno. 
+
+#Components Required
+
+Arduino Uno (ATmega328P-based microcontroller board) – 1
+
+Seven Segment Display (Common Cathode) – 1
+
+Resistors (220Ω for each LED segment, 10kΩ for pull-down resistor)
+
+Proteus software for simulation
+
+#Overview of Components
+
+Arduino Uno
+A microcontroller development board based on the ATmega328P. It provides 14 digital I/O pins, 6 analog inputs, and is programmed using the Arduino IDE.
+
+Seven Segment Display
+A display device made of 7 LEDs arranged in the shape of the digit “8”. By turning ON specific LEDs, numbers from 0–9 can be displayed.
+
+Common Cathode: All cathodes are tied to ground; segments are turned ON by applying HIGH to segment pins.
+
